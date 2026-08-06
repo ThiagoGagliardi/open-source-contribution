@@ -1,0 +1,10 @@
+requests==2.31.0
+beautifulsoup4==4.12.2
+pandas==2.1.4
+selenium==4.15.2
+openpyxl==3.1.2
+PyPDF2==3.0.1
+schedule==1.2.0
+python-dotenv==1.0.0
+lxml==4.9.3
+cryptography==41.0.7
