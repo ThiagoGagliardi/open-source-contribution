@@ -15,7 +15,7 @@ Este repositório reúne materiais de estudo e exemplos usados durante o desafio
 ## Como usar
 
 ```bash
-git clone https://github.com/Thiago1326/open-source-contribution.git
+git clone https://github.com/ThiagoGagliardi/open-source-contribution.git
 cd open-source-contribution
 ```
 
@@ -33,4 +33,4 @@ Projeto de estudo, em andamento. O objetivo era praticar contribuição open sou
 
 ## Autor
 
-Thiago da Silva Gagliardi — [Thiago1326](https://github.com/Thiago1326)
+Thiago da Silva Gagliardi — [ThiagoGagliardi](https://github.com/ThiagoGagliardi)
